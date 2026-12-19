@@ -93,6 +93,8 @@ jobs:
           make test
   cygwin:
     runs-on: windows-latest
+    env:
+      SHELLOPTS: igncr
     steps:
     - name: Set up Cygwin
       uses: cygwin/cygwin-install-action@master
